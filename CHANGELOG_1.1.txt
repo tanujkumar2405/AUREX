@@ -1,0 +1,10 @@
+AUREX 1.1 voice and conversation refinement
+- Uses the latest uploaded agent/server/app.js/requirements files as the base.
+- More natural, concise Indian English/Hindi/Hinglish assistant style.
+- Avoids repetitive greetings, over-familiar language, and unnecessary use of Boss.
+- Browser TTS prefers an available Indian English/Hindi voice and a calmer speaking rate.
+- Speech recognition prevents overlapping recognition sessions and only sends consolidated final segments.
+- Token input is trimmed before WebSocket authentication.
+- Note: browser speech recognition quality depends on Chrome/Edge and installed/browser-provided speech services.
+- Note: a male Indian voice is selected only if an appropriate voice is installed and exposed by the browser. Otherwise the browser fallback voice is used.
+- No local Whisper model is included in this update; add it as a separate optional STT module after verifying this baseline.

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUREX | Personal Intelligence</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main class="shell">
+<header>
+  <div class="mark">A</div><div><h1>AUREX</h1><p>PERSONAL INTELLIGENCE SYSTEM</p></div>
+  <span id="state" class="pill">CONNECTING</span>
+</header>
+<section class="hero">
+  <div class="orb"><div class="orbcore"></div></div>
+  <h2 id="headline">Your system is coming online.</h2>
+  <p id="subhead">Your assistant is ready when you are.</p>
+</section>
+<section class="status">
+  <div><small>CORE</small><b id="core">Starting</b></div>
+  <div><small>ESP32 NODE</small><b id="esp">Not connected</b></div>
+  <div><small>LOCAL TIME · IST</small><b id="clock">--:--</b></div>
+</section>
+<section class="chat">
+  <div id="log" class="log" aria-live="polite"></div>
+  <div class="controls">
+    <input id="message" placeholder="Talk to AUREX..." autocomplete="off" maxlength="4000">
+    <button id="send">Send</button><button id="mic" title="Start voice input" aria-label="Start voice input">🎙</button>
+  </div>
+  <div class="voicebar">
+    <label><input type="checkbox" id="speak" checked> Speak responses</label>
+    <label>Recognition language
+      <select id="language">
+        <option value="en-IN">Indian English</option>
+        <option value="hi-IN">Hindi / Hinglish (best effort)</option>
+      </select>
+    </label>
+    <label><input type="checkbox" id="continuous"> Continuous listening (experimental)</label>
+  </div>
+  <div id="voiceStatus" class="hint">Voice input uses your browser's speech engine. Choose Hindi/Hinglish for mixed speech or Indian English. Recognition quality depends on the browser service. Spoken replies prefer an available Indian voice; voice gender depends on installed Windows/browser voices.</div>
+</section>
+<section class="chat learning-panel">
+  <h3>Learning Engine</h3>
+  <p class="hint">AUREX researches one curated topic per day. You can also start a focused research task.</p>
+  <div class="controls">
+    <input id="learnTopic" placeholder="What should AUREX learn? e.g. ESP32 secure boot" maxlength="300">
+    <select id="learnDomain">
+      <option>technology</option><option>cybersecurity</option><option>science</option><option>general knowledge</option><option>personal projects</option><option>programming</option><option>electronics &amp; hardware</option><option>AI &amp; machine learning</option>
+    </select>
+    <button id="learnButton">Research</button>
+  </div>
+  <div id="learnStatus" class="hint">Learning engine status will appear here.</div>
+</section>
+<footer>Local-first prototype · Microphone starts only when you activate it</footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

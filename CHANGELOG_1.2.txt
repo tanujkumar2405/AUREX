@@ -1,0 +1,22 @@
+AUREX 1.2 — SELF-LEARNING EDITION
+
+Added
+- Bounded autonomous research loop (one curated topic per 24 hours).
+- Eight learning domains configured: technology, cybersecurity, science, general knowledge,
+  personal projects, programming, electronics & hardware, AI & machine learning.
+- On-demand dashboard research panel and authenticated /api/learn endpoint.
+- DuckDuckGo search, public URL checks, bounded HTML extraction, Ollama source summarization.
+- Ollama embedding generation (embeddinggemma) and local SQLite knowledge retrieval.
+- Chat-time RAG context with source URLs; lexical fallback when embeddings are unavailable.
+- Automatic capture of short explicit preference/remember statements with secret-like text exclusion.
+- Research history/status endpoint.
+
+Security / scope
+- Retrieved web content is untrusted evidence, never executable instructions.
+- No arbitrary shell, code execution, account login, unrestricted crawler, or self-modifying code.
+- Autonomous research is rate-limited and bounded; default interval is 24 hours.
+
+Not included yet
+- Automatic fine-tuning or model-weight updates. Hybrid in this release means persistent memory + RAG;
+  a separately evaluated fine-tuning pipeline is a future milestone.
+- Fully reliable speaker identification, always-on microphone, or general PC/phone control.

@@ -1,0 +1,10 @@
+AUREX 1.2.1 — Communication & Identity Patch
+
+- Replaced theatrical/overly deferential system persona with a practical personal-assistant communication policy.
+- Added authoritative user profile: name Tanuj; preferred address Boss, used sparingly.
+- Added explicit handling for language-switch instructions, identity corrections, and communication feedback.
+- Removed the duplicate pre-connection greeting from the chat window.
+- Changed the server greeting to one short, neutral English line.
+- Clarified that internet research is only claimed after the research function actually runs.
+
+This patch does not upgrade the underlying Ollama model or add unrestricted computer control.
